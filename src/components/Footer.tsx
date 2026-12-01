@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import CodeLastVerified from '@/components/CodeLastVerified'
 import CTAButton from '@/components/CTAButton'
 import { SITE } from '@/data/site'
 
@@ -106,6 +107,7 @@ export default function Footer() {
           <p className="text-muted text-xs leading-relaxed">
             Affiliate disclosure: If you create a Star Citizen account using referral code STAR-GCQJ-N6NC, the site owner may receive an in-game bonus. Your 50,000 UEC new-player bonus is not affected.
           </p>
+          <CodeLastVerified className="text-muted text-xs" />
           <p className="text-muted text-xs">
             © {year} iheldtheline.com — created by {SITE.author}
           </p>
