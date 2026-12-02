@@ -96,6 +96,23 @@ export default function Footer() {
 
         <div className="border-t border-gold/10 pt-6 space-y-2">
           <p className="text-muted text-xs leading-relaxed">
+            Part of the{' '}
+            <a
+              href="https://dayonecitizen.com"
+              className="text-gold hover:text-goldDark transition-colors"
+            >
+              Day One Citizen network
+            </a>
+            .
+          </p>
+          {/* RSI's required fan-site notice: exact text, same size as the other notices.
+              Ledger claim rsi-fan-site-notice. */}
+          <p className="text-muted text-xs leading-relaxed">
+            This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium
+            group of companies. All content on this site not authored by its host or users are
+            property of their respective owners.
+          </p>
+          <p className="text-muted text-xs leading-relaxed">
             iheldtheline.com is an unofficial fan site. It is not affiliated with, endorsed by, or
             connected to Cloud Imperium Games, Roberts Space Industries, or the Star Citizen
             franchise.

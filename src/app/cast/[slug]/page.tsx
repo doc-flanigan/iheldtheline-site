@@ -21,11 +21,11 @@ export async function generateMetadata({
 
   return {
     title: `${member.actor} in Squadron 42`,
-    description: `${member.actor} plays ${member.character} in Squadron 42.`,
+    description: member.metaDescription,
     alternates: { canonical: `/cast/${slug}` },
     openGraph: {
       title: `${member.actor} in Squadron 42 — ${member.character}`,
-      description: `${member.actor} plays ${member.character} in Squadron 42.`,
+      description: member.metaDescription,
       url: `/cast/${slug}`,
       images: [
         {

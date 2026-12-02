@@ -532,6 +532,15 @@
         ]
       },
       {
+        "id": "sq42-release-q2-2027",
+        "claim": "In the August 27, 2026 Letter from the Chairman, CIG moved Squadron 42 from its 2026 target to a Q2 2027 release window.",
+        "status": "verified",
+        "sources": [
+          "https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman",
+          "https://support.robertsspaceindustries.com/hc/en-us/articles/360042914633-Where-can-I-download-Squadron-42"
+        ]
+      },
+      {
         "id": "sq42-separate-title-no-live-sp-mode",
         "claim": "Squadron 42 is a separate, not-yet-released single-player title; the live Star Citizen PU has no dedicated single-player campaign mode.",
         "status": "verified",

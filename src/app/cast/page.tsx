@@ -8,9 +8,10 @@ import { CAST } from '@/data/cast'
 import { SITE } from '@/data/site'
 
 export const metadata: Metadata = {
-  title: 'Squadron 42 Cast — Hamill, Oldman & More',
+  // Absolute title (no site suffix) so the cast names fit in 60 characters.
+  title: { absolute: 'Squadron 42 Cast: Hamill, Oldman, Anderson, Cavill & More' },
   description:
-    'The confirmed Squadron 42 cast: Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill, Andy Serkis, and more — with confirmed roles and sources.',
+    'Squadron 42 stars Mark Hamill (Old Man Colton), Gary Oldman (Admiral Bishop), Gillian Anderson (Captain MacLaren) and Henry Cavill (Commander Enright).',
   alternates: { canonical: '/cast' },
   openGraph: {
     title: 'Squadron 42 Cast — Mark Hamill, Gary Oldman, Gillian Anderson & More',
@@ -47,7 +48,7 @@ export default function CastPage() {
       <PageHeader
         eyebrow="Confirmed Cast"
         title="Squadron 42 Cast"
-        description="Squadron 42 features a star-studded cast with full motion-capture performances throughout. All cast members confirmed via official Cloud Imperium Games sources."
+        description="Squadron 42 stars Mark Hamill as Steve “Old Man” Colton, Gary Oldman as Admiral Ernst Bishop, Gillian Anderson as Captain Rachel MacLaren and Henry Cavill as Commander Ryan Enright. Andy Serkis, John Rhys-Davies, Liam Cunningham, Mark Strong, Ben Mendelsohn and Sophie Wu are also confirmed. Every name below comes from an official Cloud Imperium Games source."
         image="/images/headers/cast.jpg"
         imageAlt="A female Star Citizen pilot in a dark flight helmet with glowing cyan accents, her face warmly lit inside a dim ship interior."
       />
