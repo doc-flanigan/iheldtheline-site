@@ -74,3 +74,7 @@ not buyer intent. Treat as an authority/brand asset that links toward the hub.
 ## Claims ledger (network-wide)
 
 Fact-checked claims are tracked in the portfolio claims ledger: `../docs/claims/` — one md file per claim (canonical text, status, official sources, lastVerified, usage map). Before adding or rewording a factual claim on this site, grep the ledger; a `verified` entry is network canon. Any edit that adds, changes, or removes a factual claim must update the matching claim file's `usage` list (or create the file — see the ledger README.md).
+
+## SEO desk
+
+Before any content, copy, metadata, schema, or SEO change, read `docs/seo-desk.md`. Follow its Rules. When you finish an Open item, move it to Done with the date and the PR or commit. Never delete items the SEO desk wrote.
