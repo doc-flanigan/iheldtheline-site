@@ -7,6 +7,8 @@ import { SITE } from '@/data/site'
 const EXPLORE_LINKS = [
   { href: '/news', label: 'Development News' },
   { href: '/release-date', label: 'Release Date Tracker' },
+  { href: '/steam', label: 'Squadron 42 on Steam' },
+  { href: '/playtest-event', label: 'Playtest Event' },
   { href: '/gameplay', label: 'Gameplay Systems' },
   { href: '/cast', label: 'Cast' },
   { href: '/videos', label: 'Official Videos' },

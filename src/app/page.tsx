@@ -142,11 +142,14 @@ export default function Home() {
       />
       <main>
         {/* Hero */}
-        <div className="relative bg-navy bg-[url('/images/hero/hero-01.jpg')] bg-cover bg-center">
+        <div className="relative bg-navy bg-[url('/images/hero/sq42-hangar.jpg')] bg-cover bg-center">
           <div className="absolute inset-0 bg-gradient-to-b from-navy/50 via-navy/75 to-navy pointer-events-none" />
           <div className="relative container-wide">
             <ReleaseWindow />
           </div>
+          <p className="absolute bottom-2 right-3 text-[10px] text-starwhite/40">
+            Background: official Squadron 42 screenshot &copy; Cloud Imperium Games
+          </p>
         </div>
 
         {/* What is Squadron 42 */}
