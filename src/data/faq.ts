@@ -20,9 +20,8 @@ export const FAQ: FaqItem[] = [
   {
     question: 'When does Squadron 42 release?',
     answer:
-      'Cloud Imperium Games is targeting Q2 2027 — April to June 2027. Chris Roberts set that window in the August 27, 2026 Letter from the Chairman, moving Squadron 42 out of its previous 2026 target to avoid launching alongside Grand Theft Auto 6. No specific day has been announced, and Roberts has said the studio will not run a long marketing campaign ahead of launch.',
-    sourceUrl:
-      'https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman',
+      'June 30, 2027. Cloud Imperium Games announced the date on December 16, 2026 with its Official Release Date Trailer and squadron42.com, and Steam lists the same date. It is the last day of the Q2 2027 window Chris Roberts set in the August 27, 2026 Letter from the Chairman, which moved Squadron 42 out of 2026 to avoid launching alongside Grand Theft Auto 6. No launch time has been given.',
+    sourceUrl: 'https://squadron42.com/en/',
   },
   {
     question: 'Why was Squadron 42 delayed to 2027?',

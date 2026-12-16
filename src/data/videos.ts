@@ -9,12 +9,30 @@ export type VideoEntry = {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    date: '2026-12-16',
+    title: 'Squadron 42 | Official Release Date Trailer',
+    description:
+      'The 30-second trailer that announced the Squadron 42 release date, June 30, 2027, published on the official Squadron 42 channel on December 16, 2026.',
+    thumbnailUrl: 'https://img.youtube.com/vi/D2PJzlonUYw/maxresdefault.jpg',
+    sourceUrl: 'https://www.youtube.com/watch?v=D2PJzlonUYw',
+    duration: 'PT30S',
+  },
+  {
     date: '2026-11-11',
     title: 'Squadron 42 | Inside CIG: Community Gameplay Event',
     description:
-      'An "Inside CIG" behind-the-scenes video from the official Squadron 42 channel covering the Community Gameplay Event — the hands-on session where invited backers and content creators played Squadron 42 in the lead-up to its Q2 2027 release.',
+      'An "Inside CIG" behind-the-scenes video from the official Squadron 42 channel covering the Community Gameplay Event — the hands-on session where invited backers and content creators played Squadron 42 in the lead-up to its June 30, 2027 release.',
     thumbnailUrl: 'https://img.youtube.com/vi/6JHK6KPap-M/maxresdefault.jpg',
     sourceUrl: 'https://www.youtube.com/watch?v=6JHK6KPap-M',
+  },
+  {
+    date: '2026-10-10',
+    title: 'Squadron 42 | Official Wishlist Trailer | The Oath',
+    description:
+      'The wishlist trailer published October 10, 2026, the day the Squadron 42 Steam page went live: enlist as a rookie in the UEE Navy. Its "Take your oath" line returns on the relaunched squadron42.com.',
+    thumbnailUrl: 'https://img.youtube.com/vi/i4rVtLAenmk/maxresdefault.jpg',
+    sourceUrl: 'https://www.youtube.com/watch?v=i4rVtLAenmk',
+    duration: 'PT3M34S',
   },
   {
     date: '2024-10-19',

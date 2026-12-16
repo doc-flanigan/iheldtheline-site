@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'Can you play Squadron 42 right now?',
-    a: 'No. Squadron 42 has not been released in any form. CIG is targeting Q2 2027, moved from 2026 in the August 2026 Letter from the Chairman. Buying it today means paying now and playing later.',
+    a: 'No. Squadron 42 has not been released in any form. It releases on June 30, 2027, the date CIG announced on December 16, 2026. Buying it today means paying now and playing later.',
   },
   {
     q: 'How long is the Squadron 42 campaign?',
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'When does Squadron 42 release?',
-    a: 'The only official commitment is a Q2 2027 window — April to June 2027 — announced August 27, 2026. No specific day has been announced. The game is content complete, with polish, optimization, and bug fixing remaining.',
+    a: 'June 30, 2027. CIG announced the date on December 16, 2026. It is the last day of the Q2 2027 window CIG set on August 27, 2026. The game is content complete, with polish, optimization, and bug fixing remaining.',
   },
 ]
 
@@ -104,7 +104,7 @@ export default function WorthBuyingPage() {
               What you would be paying for is well defined: a single-player
               campaign officially confirmed at over forty hours, content
               complete per CIG&apos;s May 2026 Letter from the Chairman, and
-              targeting a Q2 2027 release after the August 2026 delay out of
+              releasing June 30, 2027, after the August 2026 delay out of
               2026. If you want a finished game with
               reviews, nothing is lost by waiting for launch. If you want to
               play something in this universe today, that game is Star Citizen
@@ -218,9 +218,9 @@ export default function WorthBuyingPage() {
                   every chapter playable from beginning to end in regular internal playthroughs
                   and only polish, optimization, and bug fixing remaining. Then, on August 27,
                   2026, Chris Roberts moved the launch to Q2 2027 — a scheduling decision to
-                  stay clear of GTA 6, not a development one. That is a meaningfully late stage
-                  of development, but it is still not a release date, and CIG has not announced
-                  one.
+                  stay clear of GTA 6, not a development one. On December 16, 2026 CIG
+                  named the day: June 30, 2027. It is the first exact release date CIG has ever
+                  given for Squadron 42.
                 </p>
                 <p className="mt-3">
                   <a
@@ -244,8 +244,8 @@ export default function WorthBuyingPage() {
                   Roberts declined to give any new date — &ldquo;it will be done when it is
                   done&rdquo; — and that stance held until the feature-complete announcement of
                   2023. In August 2026 the pattern repeated: the 2026 window CIG had committed
-                  to at CitizenCon 2954 became Q2 2027. None of that history says the Q2 2027
-                  window will slip too. It does say that a
+                  to at CitizenCon 2954 became Q2 2027. None of that history says June 30,
+                  2027 will slip too. It does say that a
                   cautious buyer loses nothing by waiting: the game will be reviewable at launch,
                   and no official statement gives preorder buyers anything you cannot get by
                   purchasing on release day. If you buy now, you are buying because you want to

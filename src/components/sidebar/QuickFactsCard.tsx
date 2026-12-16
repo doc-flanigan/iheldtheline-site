@@ -1,5 +1,5 @@
 const FACTS = [
-  { label: 'Release window', value: 'Q2 2027' },
+  { label: 'Release date', value: 'June 30, 2027' },
   { label: 'Type', value: 'Single-player campaign' },
   { label: 'Studio', value: 'Cloud Imperium Games' },
   { label: 'Engine', value: 'Star Engine (shared with Star Citizen)' },

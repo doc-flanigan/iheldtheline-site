@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: 'How do you answer the call today?',
-    a: 'Squadron 42 is not out yet — CIG announced a 2026 launch window at CitizenCon 2954, and the release window has since changed. Until it ships, the way in is Star Citizen, the playable multiplayer game in the same universe: create an RSI account, and enlisting with a referral code starts you with a 50,000 UEC bonus.',
+    a: 'Squadron 42 is not out yet — it releases on June 30, 2027. Until it ships, the way in is Star Citizen, the playable multiplayer game in the same universe: create an RSI account, and enlisting with a referral code starts you with a 50,000 UEC bonus.',
   },
 ]
 
@@ -135,8 +135,8 @@ export default function AnswerTheCallPage() {
               <section>
                 <h2 className={h2Class}>Answering the Call Today</h2>
                 <p className="text-muted text-sm leading-relaxed">
-                  CIG announced a 2026 launch window for Squadron 42 at CitizenCon 2954. The release
-                  window has since changed —{' '}
+                  CIG announced a 2026 launch window for Squadron 42 at CitizenCon 2954. The game now
+                  releases on June 30, 2027 —{' '}
                   <Link href="/release-date" className="text-gold underline hover:opacity-80">
                     the release date tracker lists every official release-date statement
                   </Link>

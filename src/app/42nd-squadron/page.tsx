@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: 'When is Squadron 42 coming out?',
-    a: 'CIG announced a 2026 launch window for Squadron 42 at CitizenCon 2954, and the release window has since changed. The release date tracker lists every official statement.',
+    a: 'June 30, 2027. CIG announced the date on December 16, 2026, after moving the game out of the 2026 window it gave at CitizenCon 2954. The release date tracker lists every official statement.',
   },
   {
     q: 'What star system is Squadron 42 set in?',
@@ -145,7 +145,7 @@ export default function FortySecondSquadronPage() {
                   </p>
                   <p>
                     CIG announced a 2026 launch window for Squadron 42 at CitizenCon 2954. The
-                    release window has since changed — the{' '}
+                    game now releases on June 30, 2027 — the{' '}
                     <Link href="/release-date" className="text-gold underline hover:opacity-80">
                       release date tracker
                     </Link>{' '}

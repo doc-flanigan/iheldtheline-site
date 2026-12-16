@@ -1,5 +1,8 @@
 # Runbook: CIG announces the Squadron 42 release date
 
+> **Executed 2026-12-16.** CIG announced June 30, 2027 (Release Date Trailer + squadron42.com; no comm-link that day).
+> Claim: `docs/claims/sq42-release-date-2027-06-30.md`. Steam minimum specs had also changed; see `sq42-steam-minimum-requirements.md`.
+
 Prepared 2026-10-12, after the Manchester playtest (Oct 9–11). In the Aug 27, 2026
 Letter from the Chairman CIG said a "specific release date" would come "shortly
 afterwards". iheldtheline owns this story for the network. The goal is to have the

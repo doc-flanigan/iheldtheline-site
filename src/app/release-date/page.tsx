@@ -6,14 +6,14 @@ import { PageSources } from '@/components/PageSources'
 import { SITE } from '@/data/site'
 
 export const metadata: Metadata = {
-  title: 'Squadron 42 Release Date — Q2 2027',
+  title: 'Squadron 42 Release Date: June 30, 2027',
   description:
-    'Squadron 42 is scheduled for Q2 2027 (April to June), per CIG’s Aug 27, 2026 letter and RSI support. No exact day yet. Every official statement.',
+    'Squadron 42 releases June 30, 2027. CIG announced the date on Dec 16, 2026 with a release date trailer. Every official CIG statement on timing.',
   alternates: { canonical: '/release-date' },
   openGraph: {
-    title: 'Squadron 42 Delayed to Q2 2027 — Every Official CIG Statement',
+    title: 'Squadron 42 Release Date: June 30, 2027 — Every Official CIG Statement',
     description:
-      'All official CIG release-window statements for Squadron 42, from feature-complete in 2023 to the Q2 2027 target.',
+      'CIG announced June 30, 2027 as the Squadron 42 release date on December 16, 2026. Every official statement, from the 2012 announcement to the date.',
     url: '/release-date',
     images: [
       {
@@ -27,6 +27,13 @@ export const metadata: Metadata = {
 }
 
 const STATEMENTS = [
+  {
+    date: 'December 2026',
+    summary:
+      'Release date announced (December 16, 2026): CIG published the "Official Release Date Trailer" on the official Squadron 42 YouTube channel and relaunched squadron42.com, which reads "Squadron 42 available on June 30 2027." Steam switched its planned release from Q2 2027 to June 30, 2027 the same day, still Windows only, with no price or pre-purchase yet. CIG had flagged a "Squadron 42 Intel Drop" for December 16 in its December 14 This Week in Star Citizen. squadron42.com also says CIG will hold pop-up launch parties around the world in the 42 days before launch, with dates and locations still to come. June 30 is the last day of the Q2 2027 window set in August. No launch time has been given.',
+    sourceLabel: 'Official Squadron 42 YouTube — Release Date Trailer',
+    sourceUrl: 'https://www.youtube.com/watch?v=D2PJzlonUYw',
+  },
   {
     date: 'August 2026',
     summary:
@@ -95,11 +102,11 @@ const STATEMENTS = [
 const faqs = [
   {
     q: 'When does Squadron 42 come out?',
-    a: 'Squadron 42 is scheduled for Q2 2027 — between April and June 2027. Chris Roberts set that window in the August 27, 2026 Letter from the Chairman, moving the game out of its 2026 target: "We have taken a look at the release windows at the start of 2027, and decided that Q2 provides a better time for Squadron 42 to release." No specific day has been announced.',
+    a: 'Squadron 42 releases on June 30, 2027. CIG announced the date on December 16, 2026 with its Official Release Date Trailer and the relaunched squadron42.com, which reads "Squadron 42 available on June 30 2027." Steam lists the same date. It is the last day of the Q2 2027 window Chris Roberts set in the August 27, 2026 Letter from the Chairman.',
   },
   {
     q: 'Does Squadron 42 have an exact release date?',
-    a: 'No — only the Q2 2027 window, announced in August 2026. CIG has avoided hard dates since the promoted 2016 window was missed; from late 2016 to late 2024 the studio\'s only answer on timing was "it will be done when it is done."',
+    a: 'Yes: June 30, 2027, announced December 16, 2026. It is the first exact day CIG has ever given for Squadron 42. The studio had avoided hard dates since the promoted 2016 window was missed; from late 2016 to late 2024 its only answer on timing was "it will be done when it is done." CIG has not given a launch time.',
   },
   {
     q: 'Is Squadron 42 finished?',
@@ -114,12 +121,12 @@ const faqs = [
     a: 'To stay clear of Grand Theft Auto 6. In the August 27, 2026 Letter from the Chairman, Chris Roberts said there is "no way" he wants his "spiritual successor to Wing Commander, a game that has had twelve years of blood, sweat and tears invested into it" launching "into the attention buzz saw of GTA6." He noted that "While GTA6 isn’t launching on PC this November, pretty much all outlets and most content creators will be all over it, not leaving a lot of room for other coverage." The delay was framed as a marketing-calendar decision rather than a development one.',
   },
   {
-    q: 'When will CIG announce an exact Squadron 42 release date?',
-    a: 'CIG said shortly after the October playtest. In the August 27, 2026 Letter from the Chairman, Chris Roberts wrote: "We\'ll be making further announcements about our release plans during this time and a specific release date shortly afterwards." The playtest for a small number of original backers and long-time content creators ran October 9–11, 2026 (October 9 and 10 were the named play days). CIG’s October 12 recap of the event gave no date. As of December 1, 2026 no date has been announced, and RSI’s support article “Where can I download Squadron 42?” (updated October 13, 2026) still gives Q2 2027. See the playtest event page for details.',
+    q: 'When did CIG announce the Squadron 42 release date?',
+    a: 'On December 16, 2026, with the Official Release Date Trailer on the Squadron 42 YouTube channel and the relaunched squadron42.com. In the August 27, 2026 Letter from the Chairman, Chris Roberts had said: "We\'ll be making further announcements about our release plans during this time and a specific release date shortly afterwards," referring to the October 9–11, 2026 backer and content-creator playtest. The date came about two months after that event. See the playtest event page for details.',
   },
   {
     q: 'Has Squadron 42 been delayed before?',
-    a: 'Yes, repeatedly. A 2016 release window promoted at CitizenCon 2015 was missed; in October 2020 Chris Roberts confirmed there would be no release that year and gave no new date; and the 2026 window announced at CitizenCon 2954 was dropped in August 2026 in favour of Q2 2027, which is now the official target.',
+    a: 'Yes, repeatedly. A 2016 release window promoted at CitizenCon 2015 was missed; in October 2020 Chris Roberts confirmed there would be no release that year and gave no new date; and the 2026 window announced at CitizenCon 2954 was dropped in August 2026 in favour of Q2 2027. In December 2026 CIG set June 30, 2027, inside that window.',
   },
   {
     q: 'Do I need Star Citizen to play Squadron 42?',
@@ -165,7 +172,7 @@ export default function ReleaseDatePage() {
       <PageHeader
         eyebrow="Release Date Tracker"
         title="Squadron 42 Release Date"
-        description="Every official statement from Cloud Imperium Games on the Squadron 42 release window. No speculation — CIG sources only."
+        description="Squadron 42 releases June 30, 2027. Every official statement from Cloud Imperium Games on its release, newest first. No speculation — CIG sources only."
         image="/images/headers/release-date.jpg"
         imageAlt="Close-up of a Star Citizen capital ship's armored engine section erupting in orange thruster flame as blue light streaks past in deep space."
       />
@@ -175,10 +182,32 @@ export default function ReleaseDatePage() {
             {/* Direct answer */}
             <p className="max-w-2xl text-base leading-relaxed text-muted mb-10">
               <strong className="text-starwhite">
-                Squadron 42 is scheduled for Q2 2027 (April to June 2027), with no
-                exact day announced.
+                Squadron 42 releases on June 30, 2027.
               </strong>{' '}
-              Chris Roberts set that window in the{' '}
+              Cloud Imperium Games announced the date on December 16, 2026 with its{' '}
+              <a
+                href="https://www.youtube.com/watch?v=D2PJzlonUYw"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gold hover:text-goldDark transition-colors"
+              >
+                Official Release Date Trailer
+              </a>{' '}
+              and the relaunched{' '}
+              <a
+                href="https://squadron42.com/en/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gold hover:text-goldDark transition-colors"
+              >
+                squadron42.com
+              </a>
+              , which reads &ldquo;Squadron 42 available on June 30 2027.&rdquo; The{' '}
+              <Link href="/steam" className="text-gold hover:text-goldDark transition-colors">
+                Steam page
+              </Link>{' '}
+              lists the same date, Windows only. It is the last day of the Q2 2027 window
+              Chris Roberts set in the{' '}
               <a
                 href="https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman"
                 target="_blank"
@@ -187,31 +216,13 @@ export default function ReleaseDatePage() {
               >
                 Letter from the Chairman of August 27, 2026
               </a>
-              , and RSI&rsquo;s support article{' '}
-              <a
-                href="https://support.robertsspaceindustries.com/hc/en-us/articles/360042914633-Where-can-I-download-Squadron-42"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gold hover:text-goldDark transition-colors"
-              >
-                &ldquo;Where can I download Squadron 42?&rdquo;
-              </a>{' '}
-              (updated October 13, 2026) still gives Q2 2027. The letter moved the
-              game out of its 2026 window to avoid launching alongside Grand Theft
-              Auto 6. In the same letter Roberts
-              said an exact release date will be announced shortly after a
-              backer and content-creator play session on October 9 and 10, 2026,
-              which ran October 9&ndash;11 (see the{' '}
+              , which moved the game out of 2026 to avoid launching alongside Grand Theft
+              Auto 6. That letter promised a specific date shortly after the October 2026{' '}
               <Link href="/playtest-event" className="text-gold hover:text-goldDark transition-colors">
-                playtest event page
+                backer playtest
               </Link>
-              ). CIG&rsquo;s words: &ldquo;We&rsquo;ll be making further
-              announcements about our release plans during this time and a
-              specific release date shortly afterwards.&rdquo; CIG&rsquo;s October 12
-              recap of the event gave no date, and as of December 1, 2026 none has
-              been announced.
-              The game is content complete, every chapter is fully playable
-              internally, and the studio is preparing it for Beta.
+              ; it came about two months later. CIG has not given a launch time, a price or
+              a pre-purchase option yet.
             </p>
 
             {/* What we know summary */}
@@ -221,8 +232,8 @@ export default function ReleaseDatePage() {
               </p>
               <ul className="space-y-2 text-sm text-muted leading-relaxed list-disc list-inside">
                 <li>
-                  <span className="text-starwhite font-semibold">Q2 2027</span> is the current
-                  release target, set August 27, 2026 — no specific day announced.
+                  <span className="text-starwhite font-semibold">June 30, 2027</span> is the
+                  release date, announced December 16, 2026. No launch time has been given.
                 </li>
                 <li>
                   The game was{' '}
@@ -248,10 +259,16 @@ export default function ReleaseDatePage() {
                   the game is now content complete and being prepared for Beta.
                 </li>
                 <li>
-                  A{' '}
-                  <span className="text-starwhite font-semibold">specific release date</span> is
-                  due &ldquo;shortly after&rdquo; the October 9&ndash;10, 2026 backer and
-                  content-creator play sessions, per the same letter.
+                  The August 2026 letter set a{' '}
+                  <span className="text-starwhite font-semibold">Q2 2027 window</span> and
+                  promised a specific date &ldquo;shortly afterwards&rdquo; the October 2026
+                  playtest. June 30 is the last day of that window.
+                </li>
+                <li>
+                  CIG plans{' '}
+                  <span className="text-starwhite font-semibold">pop-up launch parties</span>{' '}
+                  around the world in the 42 days before launch; dates and locations are
+                  still to come, per squadron42.com.
                 </li>
                 <li>
                   The original plan was to ship in{' '}
@@ -259,8 +276,8 @@ export default function ReleaseDatePage() {
                   Roberts confirmed this when announcing the move to Q2 2027.
                 </li>
                 <li>
-                  Squadron 42&rsquo;s Steam page is live with a Q2 2027 planned-release label, but no
-                  beta, demo or exact date has been announced yet. See{' '}
+                  Squadron 42&rsquo;s Steam page lists June 30, 2027, Windows only. It is still
+                  wishlist only: no price, pre-purchase or demo yet. See{' '}
                   <Link href="/steam" className="text-gold hover:text-goldDark transition-colors">
                     Squadron 42 on Steam
                   </Link>
@@ -269,12 +286,12 @@ export default function ReleaseDatePage() {
               </ul>
               <p className="mt-4">
                 <a
-                  href="https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman"
+                  href="https://squadron42.com/en/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gold text-xs hover:text-goldDark transition-colors"
                 >
-                  Source: RSI Comm-Link — Letter From The Chairman (August 2026) →
+                  Source: squadron42.com (December 2026) →
                 </a>
               </p>
             </div>

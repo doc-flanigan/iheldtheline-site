@@ -31,7 +31,7 @@ const KNOWN_FACTS = [
   {
     label: 'Status',
     value:
-      'Over. The event ran Friday, October 9 through Sunday, October 11, 2026. CIG’s October 12 recap says around 140 community members attended and played Squadron 42 for five hours, plus an extra hour of a story chapter aboard an adrift Xi’an ship. As of October 13, no release date has been announced; the Q2 2027 window stands.',
+      'Over. The event ran Friday, October 9 through Sunday, October 11, 2026. CIG’s October 12 recap says around 140 community members attended and played Squadron 42 for five hours, plus an extra hour of a story chapter aboard an adrift Xi’an ship. On December 16, 2026 CIG announced the release date: June 30, 2027.',
   },
   {
     label: 'What',
@@ -67,19 +67,19 @@ const faqs = [
   },
   {
     q: 'Can I play Squadron 42 now?',
-    a: 'No. The Manchester playtest was invite-only and had no public sign-up. CIG has not announced a public playtest, and Squadron 42 has not been released. The official release window is Q2 2027 (April to June 2027).',
+    a: 'No. The Manchester playtest was invite-only and had no public sign-up. CIG has not announced a public playtest. Squadron 42 releases on June 30, 2027, the date CIG announced on December 16, 2026.',
   },
   {
     q: 'Who was invited?',
     a: 'In the August 27, 2026 Letter from the Chairman, CIG said it is allowing “a small number of original backers and long-time Star Citizen content creators” to play Squadron 42 on October 9 and 10. The invitation emails were addressed to “those who Held the Line.” CIG has not published public criteria and there is no way to apply.',
   },
   {
-    q: 'When will CIG announce the Squadron 42 release date?',
-    a: 'CIG said shortly after this playtest. In the same letter: "We’ll be making further announcements about our release plans during this time and a specific release date shortly afterwards." As of October 12, 2026, the day after the event ended, no release date has been announced, and the Q2 2027 window stands. We update this page when CIG announces one.',
+    q: 'When did CIG announce the Squadron 42 release date?',
+    a: 'On December 16, 2026, about two months after this playtest: June 30, 2027. In the August letter CIG had said: "We’ll be making further announcements about our release plans during this time and a specific release date shortly afterwards." The date came with an Official Release Date Trailer and the relaunched squadron42.com. Our release date tracker has the details.',
   },
   {
     q: 'Does the October 2026 playtest mean the release date is close?',
-    a: 'The playtest is not the release. On August 27, 2026 Chris Roberts moved Squadron 42 from 2026 to Q2 2027 to avoid launching alongside GTA 6. In the same letter he tied this event to the launch plan: CIG will make further announcements about its release plans during the sessions and a specific release date shortly afterwards. See our release date tracker for every official statement.',
+    a: 'The playtest was not the release. On August 27, 2026 Chris Roberts moved Squadron 42 from 2026 to Q2 2027 to avoid launching alongside GTA 6, and tied this event to the launch plan: a specific release date would follow shortly afterwards. CIG announced that date on December 16, 2026: June 30, 2027. See our release date tracker for every official statement.',
   },
   {
     q: 'Is this the first time anyone outside CIG has played Squadron 42?',
@@ -184,9 +184,12 @@ export default function PlaytestEventPage() {
               opportunity to play Squadron 42 this October 9th and 10th.&rdquo;
               The event was invite-only, with no sign-up page and no ticket
               sale. In CIG&rsquo;s October 12 recap, around 140 community
-              members attended and played Squadron 42 for five hours. As of
-              October 13, no release date has been announced, and the Q2 2027
-              window stands.
+              members attended and played Squadron 42 for five hours. On
+              December 16, 2026 CIG announced the release date:{' '}
+              <Link href="/release-date" className="text-gold hover:text-goldDark transition-colors">
+                June 30, 2027
+              </Link>
+              .
             </p>
 
             {/* What we know summary */}
@@ -231,7 +234,7 @@ export default function PlaytestEventPage() {
                 <li>CIG says photos from the weekend will be shared soon.</li>
               </ul>
               <p className="text-muted text-sm leading-relaxed">
-                The recap gives no release date. CIG closed it by pointing players to the
+                The recap gave no release date. CIG closed it by pointing players to the
                 Squadron 42 trailer and asking them to{' '}
                 <Link href="/steam" className="text-gold hover:text-goldDark transition-colors">
                   wishlist on Steam
@@ -243,7 +246,7 @@ export default function PlaytestEventPage() {
             {/* What CIG said comes next */}
             <section className="max-w-2xl mb-14">
               <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-gold mb-4">
-                What CIG said comes next
+                What came next: the release date
               </h2>
               <p className="text-muted text-sm leading-relaxed mb-4">
                 The sentence after the playtest announcement in the same Letter
@@ -255,15 +258,15 @@ export default function PlaytestEventPage() {
                 shortly afterwards.&rdquo;
               </blockquote>
               <p className="text-muted text-sm leading-relaxed">
-                That is CIG&rsquo;s stated intention, not an announcement. As of
-                October 12, 2026 no Squadron 42 release date has been announced,
-                and the{' '}
-                <strong className="text-starwhite">Q2 2027</strong> window set in
-                that letter stands. We update this page and the{' '}
+                CIG kept that promise about two months later. On December 16, 2026
+                it published an Official Release Date Trailer and relaunched
+                squadron42.com with the date:{' '}
+                <strong className="text-starwhite">June 30, 2027</strong>, the last
+                day of the Q2 2027 window set in that letter. The{' '}
                 <Link href="/release-date" className="text-gold hover:text-goldDark transition-colors">
                   release date tracker
                 </Link>{' '}
-                when CIG publishes a date.
+                has every official statement.
               </p>
             </section>
 

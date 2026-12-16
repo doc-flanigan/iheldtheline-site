@@ -10,6 +10,16 @@ export type NewsEntry = {
 
 export const NEWS: NewsEntry[] = [
   {
+    slug: 'squadron-42-release-date-announced',
+    metaTitle: 'Squadron 42 Release Date: Jun 30, 2027',
+    date: '2026-12-16',
+    headline: 'Squadron 42 Release Date Announced: June 30, 2027',
+    summary:
+      'Cloud Imperium Games announced Squadron 42\'s release date on December 16, 2026: June 30, 2027. The date arrived with an "Official Release Date Trailer" on the official Squadron 42 YouTube channel and a relaunched squadron42.com, which reads "Squadron 42 available on June 30 2027." Steam switched its planned release from Q2 2027 to the same date, Windows only, still with no price or pre-purchase. CIG had trailed a "Squadron 42 Intel Drop" for December 16 in its December 14 This Week in Star Citizen. June 30 is the last day of the Q2 2027 window Chris Roberts set in August, and the date comes about two months after the October backer playtest he said it would follow. squadron42.com also promises pop-up launch parties around the world in the 42 days before launch, with dates and locations still to come. No launch time has been given.',
+    sourceLabel: 'Official Squadron 42 YouTube — Release Date Trailer',
+    sourceUrl: 'https://www.youtube.com/watch?v=D2PJzlonUYw',
+  },
+  {
     slug: 'sq42-manchester-playtest-recap',
     metaTitle: 'SQ42 Playtest Recap: ~140 Attendees',
     date: '2026-10-12',

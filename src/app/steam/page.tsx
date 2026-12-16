@@ -10,14 +10,14 @@ const IMG_ALT =
   'A grey heavy fighter with a manned top turret and open side hatch races low over an orange desert blurred by speed.'
 
 export const metadata: Metadata = {
-  title: 'Squadron 42 on Steam: Wishlist & Release Window',
+  title: 'Squadron 42 on Steam: June 30, 2027 Release',
   description:
-    'Squadron 42’s Steam page went live October 10, 2026. You can wishlist it, but not buy it yet. Release window, system requirements, and RSI account linking explained.',
+    'Squadron 42 releases on Steam June 30, 2027. Wishlist only for now: no price or pre-purchase. Release date, new system requirements and RSI account linking.',
   alternates: { canonical: '/steam' },
   openGraph: {
-    title: 'Squadron 42 on Steam: Wishlist Now, Release Window, Requirements',
+    title: 'Squadron 42 on Steam: Wishlist Now, June 30, 2027 Release, Requirements',
     description:
-      'Squadron 42’s Steam page is live: wishlist only, planned release Q2 2027, Windows only. What it shows and what it does not.',
+      'Squadron 42’s Steam page lists June 30, 2027, Windows only. Wishlist only for now. What it shows and what it does not.',
     url: '/steam',
     images: [{ url: '/images/headers/worth-buying.jpg', width: 1920, height: 1080, alt: IMG_ALT }],
   },
@@ -25,21 +25,22 @@ export const metadata: Metadata = {
 
 const MIN_SPECS = [
   ['OS', 'Windows 11'],
-  ['Processor', 'Quad Core CPU – Intel: i7 (Sandy Bridge or later), AMD: Bulldozer or later'],
+  ['Processor', '64-bit 6-core with AVX2 & FMA3 instruction sets: Intel Core i5-10400 | AMD Ryzen 5 3600'],
   ['Memory', '16 GB RAM'],
-  ['Graphics', 'DirectX 11.1 compatible Graphics Card with 8 GB VRAM'],
+  ['Graphics', 'Vulkan 1.3 compatible graphics card, 8 GB VRAM available: Nvidia GeForce 2060 Super 8GB | AMD Radeon RX 6600 8GB | Intel Arc A770 8GB'],
   ['DirectX', 'Version 12'],
-  ['Storage', '150 GB available space'],
+  ['Network', 'Broadband Internet connection'],
+  ['Storage', '200 GB available space (SSD required)'],
 ]
 
 const faqs = [
   {
     q: 'Can I buy Squadron 42 on Steam now?',
-    a: 'No. Squadron 42’s Steam page, which went live on October 10, 2026, is wishlist only. It shows no price, no pre-purchase and no demo. Today the game is bought through the Roberts Space Industries store.',
+    a: 'No. Squadron 42’s Steam page, which went live on October 10, 2026, is wishlist only. As of December 16, 2026 it shows a June 30, 2027 release date but no price, no pre-purchase and no demo. Today the game is bought through the Roberts Space Industries store.',
   },
   {
     q: 'When does Squadron 42 release on Steam?',
-    a: 'The Steam page shows a planned release of Q2 2027, which is a window (April to June 2027), not a date. It matches the Q2 2027 window in CIG’s August 27, 2026 Letter from the Chairman. In that letter CIG said a specific release date would follow shortly after the October playtest.',
+    a: 'June 30, 2027. Steam switched from “Q2 2027” to that date on December 16, 2026, the day CIG announced it with its Official Release Date Trailer and squadron42.com. Steam lists Windows only. No launch time has been given.',
   },
   {
     q: 'Will my RSI pledge work on Steam?',
@@ -51,7 +52,7 @@ const faqs = [
   },
   {
     q: 'What are the minimum specs for Squadron 42 on Steam?',
-    a: 'Windows 11, a quad-core CPU (Intel i7 Sandy Bridge or later, or AMD Bulldozer or later), 16 GB RAM, a DirectX 11.1 compatible graphics card with 8 GB VRAM, DirectX 12, and 150 GB of storage. Recommended specs are not listed yet.',
+    a: 'As of December 16, 2026: Windows 11, a 64-bit 6-core CPU with AVX2 and FMA3 (Intel Core i5-10400 or AMD Ryzen 5 3600), 16 GB RAM, a Vulkan 1.3 graphics card with 8 GB VRAM (Nvidia GeForce 2060 Super, AMD Radeon RX 6600 or Intel Arc A770), DirectX 12, a broadband internet connection, and 200 GB of space on an SSD. Recommended specs are not listed yet.',
   },
   {
     q: 'Will Squadron 42 be on consoles?',
@@ -105,8 +106,9 @@ export default function SteamPage() {
                 Steam page
               </a>{' '}
               went live on October 10, 2026. It is published by Roberts Space Industries and lets you
-              add the game to your wishlist. There is no price, no pre-order and no demo. Steam lists a
-              planned release of Q2 2027.
+              add the game to your wishlist. Steam lists the release date as{' '}
+              <strong className="text-starwhite">June 30, 2027</strong>, Windows only. There is no price,
+              no pre-order and no demo yet.
             </p>
 
             <section className="max-w-2xl mb-14">
@@ -127,10 +129,10 @@ export default function SteamPage() {
             </section>
 
             <section className="max-w-2xl mb-14">
-              <h2 className={h2}>The release window Steam shows</h2>
+              <h2 className={h2}>The release date Steam shows</h2>
               <p className={p}>
-                Steam says &ldquo;Planned Release Date: Q2 2027.&rdquo; That is a window, not a day. It
-                matches the window CIG set in its August 27, 2026{' '}
+                Steam now lists June 30, 2027. Until December 16, 2026 it showed &ldquo;Q2 2027,&rdquo;
+                the window CIG set in its August 27, 2026{' '}
                 <a
                   href="https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman"
                   target="_blank"
@@ -139,8 +141,9 @@ export default function SteamPage() {
                 >
                   Letter from the Chairman
                 </a>
-                . In that letter CIG said it would make &ldquo;a specific release date shortly
-                afterwards&rdquo; following the October playtest. We track every statement on the{' '}
+                . CIG announced the exact date on December 16 with its Official Release Date Trailer
+                and squadron42.com, and Steam changed the same day. No launch time has been given. We
+                track every statement on the{' '}
                 <Link href="/release-date" className={link}>
                   release date page
                 </Link>
@@ -169,7 +172,11 @@ export default function SteamPage() {
 
             <section className="max-w-2xl mb-14">
               <h2 className={h2}>System requirements on Steam</h2>
-              <p className={p}>These are the minimum requirements as Steam lists them:</p>
+              <p className={p}>
+                These are the minimum requirements as Steam lists them on December 16, 2026. They went
+                up since the page launched in October, which listed a quad-core CPU, a DirectX 11.1
+                graphics card and 150 GB of storage.
+              </p>
               <dl className="card-surface p-5 space-y-2 text-sm leading-relaxed mb-4">
                 {MIN_SPECS.map(([k, v]) => (
                   <div key={k} className="flex gap-4">
@@ -204,7 +211,7 @@ export default function SteamPage() {
                 <a href={STEAM_URL} target="_blank" rel="noopener" className={link}>
                   Squadron 42 Steam store page
                 </a>
-                , checked October 11, 2026. CIG has since pointed players to it in its{' '}
+                , checked October 11, 2026 and again December 16, 2026. CIG has since pointed players to it in its{' '}
                 <a href="https://robertsspaceindustries.com/en/comm-link/transmission/21374-This-Week-In-Star-Citizen" target="_blank" rel="noopener" className={link}>
                   October 12 This Week in Star Citizen
                 </a>{' '}
