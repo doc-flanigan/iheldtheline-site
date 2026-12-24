@@ -1,5 +1,5 @@
 ﻿'use client'
-import { useState, useEffect, useRef } from 'react'
+import { useEffect, useRef, useSyncExternalStore } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { getRotatedReferralUrl, FALLBACK_REFERRAL_URL } from '@/lib/referral-rotator'
 
@@ -23,6 +23,9 @@ export function getCtaVariant(): 'a' | 'b' {
   }
 }
 
+const noopSubscribe = () => () => {}
+const getDefaultVariant = () => 'a' as const
+
 type Props = {
   trackingLabel?: string
   className?: string
@@ -33,12 +36,11 @@ type Props = {
 }
 
 export default function CTAButton({ trackingLabel, className = '', variants, label }: Props) {
-  const [referralUrl, setReferralUrl] = useState(FALLBACK_REFERRAL_URL)
-  const [abVariant, setAbVariant] = useState<'a' | 'b'>('a')
-  useEffect(() => {
-    setReferralUrl(getRotatedReferralUrl())
-    if (variants) setAbVariant(getCtaVariant())
-  }, [variants])
+  // Client-only values (referral URL, sticky A/B assignment) read after hydration;
+  // the server snapshot keeps the server-rendered HTML and hydration in agreement.
+  const referralUrl = useSyncExternalStore(noopSubscribe, getRotatedReferralUrl, () => FALLBACK_REFERRAL_URL)
+  const storedVariant = useSyncExternalStore(noopSubscribe, variants ? getCtaVariant : getDefaultVariant, () => 'a' as const)
+  const abVariant = variants ? storedVariant : 'a'
 
   const variantSuffix = variants ? `~${abVariant}` : ''
 
