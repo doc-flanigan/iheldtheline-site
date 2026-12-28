@@ -4,6 +4,7 @@ import PageHeader from '@/components/PageHeader'
 import Sidebar from '@/components/sidebar/Sidebar'
 import { PageSources } from '@/components/PageSources'
 import { SITE } from '@/data/site'
+import { WISHLIST } from '@/data/release'
 
 export const metadata: Metadata = {
   title: 'Squadron 42 Release Date: June 30, 2027',
@@ -99,7 +100,15 @@ const STATEMENTS = [
   },
 ]
 
-const faqs = [
+type Faq = {
+  q: string
+  a: string
+  source?: { label: string; url: string }
+  // Reader handoff to the hub, shown under the answer.
+  handoff?: { before: string; label: string; url: string }
+}
+
+const faqs: Faq[] = [
   {
     q: 'When does Squadron 42 come out?',
     a: 'Squadron 42 releases on June 30, 2027. CIG announced the date on December 16, 2026 with its Official Release Date Trailer and the relaunched squadron42.com, which reads "Squadron 42 available on June 30 2027." Steam lists the same date. It is the last day of the Q2 2027 window Chris Roberts set in the August 27, 2026 Letter from the Chairman.',
@@ -131,6 +140,27 @@ const faqs = [
   {
     q: 'Do I need Star Citizen to play Squadron 42?',
     a: 'No. Squadron 42 is a standalone single-player game set in the same universe. Star Citizen, the multiplayer game, has no single-player campaign mode — the two are separate titles.',
+  },
+  {
+    q: 'Is Squadron 42 included with Star Citizen?',
+    a: 'No, Squadron 42 is a separate game. As of October 2026, the Star Citizen game package on the RSI store, the First Flight Pack, lists the Star Citizen download and not Squadron 42.',
+    source: {
+      label: 'RSI Store — Star Citizen First Flight Pack',
+      url: 'https://robertsspaceindustries.com/en/pledge/Packages/Star-Citizen-First-Flight-Pack',
+    },
+  },
+  {
+    q: 'Does Squadron 42 have a referral code?',
+    a: 'CIG has not announced one for Squadron 42. RSI\'s referral program is for Star Citizen: a new player who enters a code when creating an account gets 50,000 UEC to spend in that game.',
+    source: {
+      label: 'RSI — Referral Program',
+      url: 'https://robertsspaceindustries.com/en/referral-program',
+    },
+    handoff: {
+      before: 'Trying Star Citizen while you wait? See how to get the ',
+      label: '50,000 UEC sign-up bonus for new players',
+      url: 'https://dayonecitizen.com/referral-code',
+    },
   },
 ]
 
@@ -203,10 +233,19 @@ export default function ReleaseDatePage() {
                 squadron42.com
               </a>
               , which reads &ldquo;Squadron 42 available on June 30 2027.&rdquo; The{' '}
+              <a
+                href={WISHLIST.steam}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gold hover:text-goldDark transition-colors"
+              >
+                Steam store page
+              </a>{' '}
+              lists the same date, Windows only (
               <Link href="/steam" className="text-gold hover:text-goldDark transition-colors">
-                Steam page
-              </Link>{' '}
-              lists the same date, Windows only. It is the last day of the Q2 2027 window
+                what the Steam page shows
+              </Link>
+              ). It is the last day of the Q2 2027 window
               Chris Roberts set in the{' '}
               <a
                 href="https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman"
@@ -277,7 +316,16 @@ export default function ReleaseDatePage() {
                 </li>
                 <li>
                   Squadron 42&rsquo;s Steam page lists June 30, 2027, Windows only. It is still
-                  wishlist only: no price, pre-purchase or demo yet. See{' '}
+                  wishlist only: no price, pre-purchase or demo yet.{' '}
+                  <a
+                    href={WISHLIST.steam}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gold hover:text-goldDark transition-colors"
+                  >
+                    Wishlist it on Steam
+                  </a>{' '}
+                  or read our guide to{' '}
                   <Link href="/steam" className="text-gold hover:text-goldDark transition-colors">
                     Squadron 42 on Steam
                   </Link>
@@ -337,10 +385,34 @@ export default function ReleaseDatePage() {
                 Release Date — FAQ
               </h2>
               <div className="space-y-4">
-                {faqs.map(({ q, a }) => (
+                {faqs.map(({ q, a, source, handoff }) => (
                   <div key={q} className="card-surface p-5">
                     <h3 className="text-starwhite font-semibold text-sm">{q}</h3>
                     <p className="text-muted text-sm leading-relaxed mt-2">{a}</p>
+                    {handoff && (
+                      <p className="text-muted text-sm leading-relaxed mt-2">
+                        {handoff.before}
+                        <a
+                          href={handoff.url}
+                          className="text-gold hover:text-goldDark transition-colors"
+                        >
+                          {handoff.label}
+                        </a>
+                        .
+                      </p>
+                    )}
+                    {source && (
+                      <p className="mt-2">
+                        <a
+                          href={source.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-gold text-xs hover:text-goldDark transition-colors"
+                        >
+                          Source: {source.label} →
+                        </a>
+                      </p>
+                    )}
                   </div>
                 ))}
               </div>

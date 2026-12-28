@@ -309,7 +309,14 @@ export default function Sq42VsStarCitizenPage() {
                   If what you want is the story campaign, there is nothing to play yet — Squadron
                   42 releases on June 30, 2027. If you want
                   to fly in this universe today, Star Citizen is the game that exists. Use a
-                  referral code when creating your account to start with bonus in-game credits.
+                  referral code when creating your account to get the{' '}
+                  <a
+                    href="https://dayonecitizen.com/referral-code"
+                    className="text-gold hover:text-goldDark transition-colors"
+                  >
+                    50,000 UEC sign-up bonus for new players
+                  </a>
+                  .{' '}
                   Brand-new to Star Citizen? The plain-English getting-started guide at{' '}
                   <a
                     href="https://dayonecitizen.com"
